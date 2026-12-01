@@ -9,7 +9,7 @@ import type {
   CauseDetailLabels,
   CauseDetails,
   DetailSectionLabels,
-} from "@/app/types/causeDetail";
+} from "@/app/types/template.type";
 
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 

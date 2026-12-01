@@ -1,8 +1,10 @@
 
 import GallerySection from "@/app/components/gallery/GallerySection";
-import galleryData from "@/app/data/gallery.json";
-import type { GalleryPageData } from "@/app/types/gallery";
+import template from "@/app/data/template.json";
+import type { GalleryPageData } from "@/app/types/template.type";
 import InnerPageBanner from "../components/InnerPageBanner";
+
+const galleryData = template.siteContent.gallery;
 
 export const metadata = {
   title: "Gallery | Change starts with showing up",

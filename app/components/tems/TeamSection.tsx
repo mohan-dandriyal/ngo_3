@@ -10,7 +10,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { ArrowUpRight, Mail } from "lucide-react";
-import type { TeamSection as TeamSectionType, TeamMember } from "@/app/types/team";
+import type { TeamSection as TeamSectionType, TeamMember } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Description, Eyebrow, SectionTitle } from "../ui/SectionContent";
 

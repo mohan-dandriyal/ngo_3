@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import template from "@/app/data/template.json";
 import Header from "./components/layout/Header";
 import Footer from "./components/layout/Footer";
 import ScrollToTop from "./components/layout/ScrollToTop";
@@ -30,9 +31,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col">
         <ScrollToTop />
         
-        <Header />
+        <Header data={template.siteContent.layout.header} />
         {children}
-        <Footer />
+        <Footer data={template.siteContent.layout.footer} />
         
         </body>
 

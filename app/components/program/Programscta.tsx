@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { ProgramsCtaData } from "@/app/types/program";
+import type { ProgramsCtaData } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 
 interface ProgramsCtaProps {

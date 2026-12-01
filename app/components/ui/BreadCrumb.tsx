@@ -3,7 +3,7 @@
 import React from "react";
 import { motion, type Variants } from "framer-motion";
 import Link from "next/link";
-import type { breadcrumb } from "@/app/types/breadcrumb";
+import type { breadcrumb } from "@/app/types/template.type";
 
 const ease: [number, number, number, number] = [0.2, 0.8, 0.15, 1];
 

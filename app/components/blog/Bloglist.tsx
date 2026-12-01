@@ -3,7 +3,7 @@
 import { useMemo, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion, type Variants } from "framer-motion";
 import { Search } from "lucide-react";
-import type { BlogListLabels, BlogPost } from "@/app/types/blog";
+import type { BlogListLabels, BlogPost } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 import BlogPostCard from "@/app/components/blog/Blogpostcard";

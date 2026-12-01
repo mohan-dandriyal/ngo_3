@@ -13,7 +13,7 @@ import {
   type Variants,
 } from "framer-motion";
 
-import type { AboutHeroContent } from "@/app/types/about";
+import type { AboutHeroContent } from "@/app/types/template.type";
 import { Description, Eyebrow, HeroTitle } from "../ui/SectionContent";
 import MainContainer from "../ui/MainContainer";
 import BreadCrumb from "../ui/BreadCrumb";

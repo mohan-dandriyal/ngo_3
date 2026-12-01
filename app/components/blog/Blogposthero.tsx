@@ -11,7 +11,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { ArrowLeft } from "lucide-react";
-import type { BlogLabels, BlogPost } from "@/app/types/blog";
+import type { BlogLabels, BlogPost } from "@/app/types/template.type";
 import { formatDate } from "@/app/lib/blog-utils";
 import MainContainer from "../ui/MainContainer";
 

@@ -4,7 +4,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import type { GallerySectionData } from "@/app/types/gallery";
+import type { GallerySectionData } from "@/app/types/template.type";
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 import MainContainer from "../ui/MainContainer";
 

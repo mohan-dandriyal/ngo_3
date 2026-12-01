@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import { Mission } from "@/app/types/about";
+import type { Mission } from "@/app/types/template.type";
 import PrimaryButton from "../ui/PrimaryButton";
 import MainContainer from "../ui/MainContainer";
 import { Description, Eyebrow, SectionTitle } from "../ui/SectionContent";

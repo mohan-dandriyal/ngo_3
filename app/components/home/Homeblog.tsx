@@ -15,7 +15,7 @@ import {
 import MainContainer from "../ui/MainContainer";
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 
-import type { BlogPost } from "@/app/types/blog";
+import type { BlogPost } from "@/app/types/template.type";
 
 type HomeBlogProps = {
   data: BlogSectionData;

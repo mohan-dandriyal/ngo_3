@@ -2,12 +2,14 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import { notFound } from "next/navigation";
 
-import data from "@/app/data/causes.json";
-import extra from "@/app/data/causeDetails.json";
+import template from "@/app/data/template.json";
 import CauseDetail from "@/app/components/cause/Causedetail";
 import LoadingScreen from "@/app/components/ui/LoadingScreen";
 
-import type { Cause, CauseDetails } from "@/app/types/causeDetail";
+import type { Cause, CauseDetails } from "@/app/types/template.type";
+
+const data = template.siteContent.causes;
+const extra = template.siteContent.causeDetails;
 
 type PageProps = {
   params: Promise<{ slug: string }>;

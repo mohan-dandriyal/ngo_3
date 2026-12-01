@@ -11,7 +11,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { JoinMission as JoinMissionType } from "@/app/types/about";
+import type { JoinMission as JoinMissionType } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Description, SectionTitle } from "../ui/SectionContent";
 

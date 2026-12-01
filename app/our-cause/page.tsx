@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
-import data from "@/app/data/causes.json";
-import type { CauseItem, HeroStat } from "@/app/types/cause";
+import template from "@/app/data/template.json";
+import type { CauseItem, HeroStat } from "@/app/types/template.type";
 import CausesHero from "@/app/components/cause/Causeshero";
 import CausesFeatured from "@/app/components/cause/Causesfeatured";
 import CausesGrid from "@/app/components/cause/Causesgrid";
 import InnerPageBanner from "../components/InnerPageBanner";
+
+const data = template.siteContent.causes;
 
 const causes = data.causes as CauseItem[];
 

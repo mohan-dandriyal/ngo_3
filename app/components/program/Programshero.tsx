@@ -11,7 +11,7 @@ import {
 } from "framer-motion";
 import { ArrowDown } from "lucide-react";
 
-import type { ProgramsHeroData, ProgramItem } from "@/app/types/program";
+import type { ProgramsHeroData, ProgramItem } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import {
   Description,

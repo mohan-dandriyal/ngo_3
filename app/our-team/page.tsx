@@ -1,9 +1,11 @@
 
 
-import data from "@/app/data/tems.json"
+import template from "@/app/data/template.json";
 import TeamSection from '../components/tems/TeamSection'
 import InnerPageBanner from '../components/InnerPageBanner'
 import { Metadata } from "next";
+
+const data = template.siteContent.team;
 
 export const metadata: Metadata = {
   title: `${data.meta.blogTitle} | ${data.meta.siteName}`,

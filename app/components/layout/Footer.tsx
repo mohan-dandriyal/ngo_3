@@ -10,12 +10,11 @@ import {
   type Variants,
 } from "framer-motion";
 
-import content from "@/app/data/header_footer.json";
-import type { footerContent } from "@/app/types/header";
+import type { footerContent } from "@/app/types/template.type";
 import { SectionTitle } from "../ui/SectionContent";
 import MainContainer from "../ui/MainContainer";
 
-const data = content.footer as footerContent & {
+type FooterContent = footerContent & {
   labels: {
     homeLink: string;
     socialNavigation: string;
@@ -171,7 +170,7 @@ function FooterLink({
   );
 }
 
-export default function Footer() {
+export default function Footer({ data }: { data: FooterContent }) {
   const {
     logo,
     about,

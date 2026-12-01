@@ -1,12 +1,14 @@
 import Hero from './components/home/Hero';
-import home from "@/app/data/home.json";
-import blog from '@/app/data/blog.json';
+import template from "@/app/data/template.json";
 
 import HomeAbout from './components/home/HomeAbout';
 import HomePrograms from './components/home/Homeprograms ';
 import HomeCauses from './components/home/Homecauses';
 import HomeBlog from './components/home/Homeblog';
 import HomeTestimonials from './components/home/Hometestimonials';
+
+const home = template.siteContent.home;
+const blog = template.siteContent.blog;
 
 export const metadata = {
   title: "Home  | Change starts with showing up.",

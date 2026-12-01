@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
-import data from "@/app/data/post.json";
-import type { BlogPost } from "@/app/types/blog";
+import template from "@/app/data/template.json";
+import type { BlogPost } from "@/app/types/template.type";
 import BlogList from "@/app/components/blog/Bloglist";
 import InnerPageBanner from "../components/InnerPageBanner";
+
+const data = template.siteContent.posts;
 
 // The JSON is plain text, so tell TypeScript the content blocks match our types
 const posts = data.posts as unknown as BlogPost[];

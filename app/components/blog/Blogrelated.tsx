@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { motion, useReducedMotion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { BlogLabels, BlogPost } from "@/app/types/blog";
+import type { BlogLabels, BlogPost } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 import BlogPostCard from "@/app/components/blog/Blogpostcard";

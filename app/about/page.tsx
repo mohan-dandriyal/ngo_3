@@ -1,8 +1,10 @@
-import about from '@/app/data/about.json'
+import template from "@/app/data/template.json";
 import OurMission from '../components/aboutCom/OurMission'
 import OurVision from '../components/aboutCom/OurVision'
 import JoinMission from '../components/aboutCom/JoinMission'
 import InnerPageBanner from '../components/InnerPageBanner'
+
+const about = template.siteContent.about;
 
 export const metadata = {
   title: "About Us | Change starts with showing up.",

@@ -11,7 +11,7 @@ import {
     type Variants,
 } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { CauseItem, CausesFeaturedLabels } from "@/app/types/cause";
+import type { CauseItem, CausesFeaturedLabels } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Eyebrow, SectionTitle } from "../ui/SectionContent";
 

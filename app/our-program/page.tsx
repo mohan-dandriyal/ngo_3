@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import data from "@/app/data/program.json";
+import template from "@/app/data/template.json";
 import ProgramsShowcase from "@/app/components/program/Programsshowcase";
 import InnerPageBanner from "../components/InnerPageBanner";
+
+const data = template.siteContent.program;
 
 const title = `${data.meta.title} | ${data.meta.siteName}`;
 

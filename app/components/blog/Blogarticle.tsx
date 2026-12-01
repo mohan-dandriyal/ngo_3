@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { motion, useReducedMotion, useScroll } from "framer-motion";
-import type { BlogLabels, BlogPost, ContentBlock } from "@/app/types/blog";
+import type { BlogLabels, BlogPost, ContentBlock } from "@/app/types/template.type";
 import { slugify } from "@/app/lib/blog-utils";
 import MainContainer from "../ui/MainContainer";
 

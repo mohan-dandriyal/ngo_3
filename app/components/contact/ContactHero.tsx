@@ -10,7 +10,7 @@ import {
   type Variants,
 } from "framer-motion";
 
-import type { ContactHero as ContactHeroType } from "@/app/types/contact";
+import type { ContactHero as ContactHeroType } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import {
   Description,

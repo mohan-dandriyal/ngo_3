@@ -10,7 +10,7 @@ import {
   type Variants,
 } from "framer-motion";
 
-import type { TeamHero as TeamHeroType } from "@/app/types/team";
+import type { TeamHero as TeamHeroType } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Description, Eyebrow, HeroTitle } from "../ui/SectionContent";
 import BreadCrumb from "../ui/BreadCrumb";

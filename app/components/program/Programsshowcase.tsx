@@ -11,7 +11,7 @@ import {
   type Variants,
 } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { ProgramItem } from "@/app/types/program";
+import type { ProgramItem } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Description, Eyebrow, SectionTitle } from "../ui/SectionContent";
 import CountUp from "@/app/components/program/Countup";

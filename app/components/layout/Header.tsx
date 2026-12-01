@@ -18,13 +18,10 @@ import {
   X,
 } from "lucide-react";
 
-import content from "@/app/data/header_footer.json";
-import { headerContent } from "@/app/types/header";
+import type { headerContent } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 
-const data: headerContent = content.header;
-
-export default function Header() {
+export default function Header({ data }: { data: headerContent }) {
   const {
     logo,
     navItems = [],

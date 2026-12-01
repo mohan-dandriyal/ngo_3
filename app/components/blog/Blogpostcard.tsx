@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { motion, type Variants } from "framer-motion";
 import { ArrowUpRight } from "lucide-react";
-import type { BlogPost } from "@/app/types/blog";
+import type { BlogPost } from "@/app/types/template.type";
 import { formatDate } from "@/app/lib/blog-utils";
 
 const ease: [number, number, number, number] = [0.2, 0.8, 0.15, 1];

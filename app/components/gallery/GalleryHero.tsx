@@ -9,7 +9,7 @@ import {
   useTransform,
 } from "framer-motion";
 
-import type { GalleryHeroData } from "@/app/types/gallery";
+import type { GalleryHeroData } from "@/app/types/template.type";
 import BreadCrumb from "../ui/BreadCrumb";
 import MainContainer from "../ui/MainContainer";
 import {

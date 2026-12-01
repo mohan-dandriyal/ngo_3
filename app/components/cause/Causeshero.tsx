@@ -10,7 +10,7 @@ import {
   type Variants,
 } from "framer-motion";
 
-import type { CausesHeroData, HeroStat } from "@/app/types/cause";
+import type { CausesHeroData, HeroStat } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 import { Description, Eyebrow, HeroTitle } from "../ui/SectionContent";
 import BreadCrumb from "../ui/BreadCrumb";

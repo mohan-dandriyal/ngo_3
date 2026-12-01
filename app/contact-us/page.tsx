@@ -1,9 +1,11 @@
 import React from 'react'
 
-import data from '@/app/data/contact.json'
+import template from "@/app/data/template.json";
 import ContactSection from '../components/contact/ContactSection'
 import InnerPageBanner from '../components/InnerPageBanner'
 import { Metadata } from 'next';
+
+const data = template.siteContent.contact;
 
 export const metadata: Metadata = {
   title: `${data.meta.blogTitle} | ${data.meta.siteName}`,

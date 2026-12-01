@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import data from "@/app/data/post.json";
-import type { BlogPost } from "@/app/types/blog";
+import template from "@/app/data/template.json";
+import type { BlogPost } from "@/app/types/template.type";
 import BlogPostHero from "@/app/components/blog/Blogposthero";
 import BlogArticle from "@/app/components/blog/Blogarticle";
 import BlogRelated from "@/app/components/blog/Blogrelated";
+
+const data = template.siteContent.posts;
 
 const posts = data.posts as unknown as BlogPost[];
 

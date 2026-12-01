@@ -23,7 +23,7 @@ import {
 import type {
   ContactSection as ContactSectionType,
   ContactMethod,
-} from "@/app/types/contact";
+} from "@/app/types/template.type";
 
 import MainContainer from "../ui/MainContainer";
 import {

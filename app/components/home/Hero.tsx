@@ -12,7 +12,7 @@ import {
   type Variants,
 } from "framer-motion";
 
-import type { HeroContent } from "@/app/types/home";
+import type { HeroContent } from "@/app/types/template.type";
 import MainContainer from "../ui/MainContainer";
 
 const ease: [number, number, number, number] = [
