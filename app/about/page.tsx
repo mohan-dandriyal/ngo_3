@@ -25,9 +25,6 @@ function About() {
         <OurVision data={about.vision} />
       </div>
 
-      {/* <div>
-        <JoinMission data={about.joinMission} />
-      </div> */}
     </div>
   )
 }
